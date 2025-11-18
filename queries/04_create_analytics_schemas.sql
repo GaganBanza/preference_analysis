@@ -1,0 +1,31 @@
+-- ============================================================================
+-- Analytics Table Schemas
+-- ============================================================================
+--
+-- NOTE: This file is intentionally minimal/empty.
+--
+-- Analytics are now calculated and displayed in real-time by:
+--   scripts/08_run_analytics.py
+--
+-- Analytics results are NOT stored in tables for this demo/prototype.
+-- They are calculated fresh each time from the derived tables:
+--   - user_interest_matrix
+--   - user_profile_master
+--   - platform_audience_summary
+--
+-- This approach provides:
+--   ✓ Always fresh insights
+--   ✓ No accumulation of synthetic data
+--   ✓ Clean separation between data preparation and analysis
+--   ✓ Easier to iterate on analytics logic
+--
+-- If you need to store analytics results for historical tracking in production,
+-- you can uncomment and modify the schema definitions below:
+--
+-- CREATE TABLE IF NOT EXISTS `${GCP_PROJECT_ID}.${GCP_DATASET_ID}.cross_platform_coherence` (...)
+-- CREATE TABLE IF NOT EXISTS `${GCP_PROJECT_ID}.${GCP_DATASET_ID}.platform_synergy_analysis` (...)
+-- CREATE TABLE IF NOT EXISTS `${GCP_PROJECT_ID}.${GCP_DATASET_ID}.category_correlation` (...)
+--
+-- ============================================================================
+
+-- No tables to create - analytics are displayed in real-time by script 08
